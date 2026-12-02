@@ -13,7 +13,7 @@ npm run preview
 
 ## Live website
 
-Pushing to `main` builds and deploys the site with GitHub Pages:
+For the first deployment, open the repository's **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. Then pushing to `main` builds and deploys the site:
 <https://jaydeep4s.github.io/Fc_R-de_Squad_/>.
 
 ## Adding the squad's real content
