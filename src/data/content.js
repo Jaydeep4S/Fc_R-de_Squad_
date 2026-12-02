@@ -15,17 +15,19 @@
  * ─────────────────────────────────────────────────────────────
  */
 
+const publicAsset = (path) => `${import.meta.env.BASE_URL}${path}`;
+
 export const SITE = {
   name: "FCRideSquad",
   tagline: "Ride Together. Ride Strong.", // from the squad's own logo
   homeCity: "Vadodara, Gujarat",
-  logo: "/brand/fcridesquad-logo.jpg",
-  icon: "/brand/fcridesquad-icon.png",
+  logo: publicAsset("brand/fcridesquad-logo.jpg"),
+  icon: publicAsset("brand/fcridesquad-icon.png"),
 };
 
 /** Hero background — a real photograph from the squad's ride to Shirdi. */
 export const HERO_PHOTO = {
-  src: "/photos/hero.jpg",
+  src: publicAsset("photos/hero.jpg"),
   alt: "FCRideSquad riders on their way to Shirdi",
   width: 2400,
   height: 1600,
@@ -33,7 +35,7 @@ export const HERO_PHOTO = {
 
 /** Full-squad group photo shown above the member cards. */
 export const SQUAD_GROUP_PHOTO = {
-  src: "/photos/squad/squad_img.webp",
+  src: publicAsset("photos/squad/squad_img.webp"),
   alt: "The full FCRideSquad together",
   width: 1536,
   height: 1152,
@@ -77,7 +79,7 @@ export const TIMELINE = [
     title: "The Roll-Out",
     date: null,
     story: null,
-    photo: { src: "/photos/timeline-01.jpg", alt: "The squad at the ride's starting point", width: 1600, height: 1067 },
+    photo: { src: publicAsset("photos/timeline-01.jpg"), alt: "The squad at the ride's starting point", width: 1600, height: 1067 },
   },
   {
     id: "stage-2",
@@ -86,7 +88,7 @@ export const TIMELINE = [
     title: null,
     date: null,
     story: null,
-    photo: { src: "/photos/timeline-02.jpg", alt: "Stage two of the ride", width: 1600, height: 1067 },
+    photo: { src: publicAsset("photos/timeline-02.jpg"), alt: "Stage two of the ride", width: 1600, height: 1067 },
   },
   {
     id: "stage-3",
@@ -95,7 +97,7 @@ export const TIMELINE = [
     title: null,
     date: null,
     story: null,
-    photo: { src: "/photos/timeline-03.jpg", alt: "Stage three of the ride", width: 1600, height: 1067 },
+    photo: { src: publicAsset("photos/timeline-03.jpg"), alt: "Stage three of the ride", width: 1600, height: 1067 },
   },
   {
     id: "stage-4",
@@ -104,7 +106,7 @@ export const TIMELINE = [
     title: null,
     date: null,
     story: null,
-    photo: { src: "/photos/timeline-04.jpg", alt: "Stage four of the ride", width: 1600, height: 1067 },
+    photo: { src: publicAsset("photos/timeline-04.jpg"), alt: "Stage four of the ride", width: 1600, height: 1067 },
   },
   {
     id: "arrival",
@@ -113,47 +115,47 @@ export const TIMELINE = [
     title: "Arrival",
     date: null,
     story: null,
-    photo: { src: "/photos/timeline-05.jpg", alt: "The squad arriving in Shirdi", width: 1600, height: 1067 },
+    photo: { src: publicAsset("photos/timeline-05.jpg"), alt: "The squad arriving in Shirdi", width: 1600, height: 1067 },
   },
 ];
 
 const FIRST_RIDE_PHOTO = {
-  src: "/photos/gallery/ride-01.jpeg",
+  src: publicAsset("photos/gallery/ride-01.jpeg"),
   alt: "FCRideSquad rider portrait",
   width: 3072,
   height: 4096,
 };
 
 const SECOND_RIDE_PHOTO = {
-  src: "/photos/gallery/ride-02.jpeg",
+  src: publicAsset("photos/gallery/ride-02.jpeg"),
   alt: "FCRideSquad rider portrait",
   width: 1080,
   height: 1440,
 };
 
 const THIRD_RIDE_PHOTO = {
-  src: "/photos/gallery/ride-03.jpeg",
+  src: publicAsset("photos/gallery/ride-03.jpeg"),
   alt: "FCRideSquad rider portrait",
   width: 960,
   height: 1280,
 };
 
 const FOURTH_RIDE_PHOTO = {
-  src: "/photos/gallery/ride-04.jpeg",
+  src: publicAsset("photos/gallery/ride-04.jpeg"),
   alt: "FCRideSquad rider portrait",
   width: 960,
   height: 1280,
 };
 
 const FIFTH_RIDE_PHOTO = {
-  src: "/photos/gallery/ride-05.jpeg",
+  src: publicAsset("photos/gallery/ride-05.jpeg"),
   alt: "FCRideSquad rider portrait",
   width: 1080,
   height: 1440,
 };
 
 const SIXTH_RIDE_PHOTO = {
-  src: "/photos/gallery/ride-06.jpeg",
+  src: publicAsset("photos/gallery/ride-06.jpeg"),
   alt: "FCRideSquad rider portrait",
   width: 1080,
   height: 1440,
@@ -175,15 +177,15 @@ const GALLERY_PHOTOS = [
 ];
 
 const MEMORY_PHOTOS = [
-  { src: "/photos/gallery/Memory-04.jpeg", alt: "FCRideSquad ride memory 04", width: 960, height: 1280 },
-  { src: "/photos/gallery/Memory-05.jpeg", alt: "FCRideSquad ride memory 05", width: 960, height: 1280 },
-  { src: "/photos/gallery/Memory-06.jpeg", alt: "FCRideSquad ride memory 06", width: 1280, height: 960 },
-  { src: "/photos/gallery/Memory-07.jpeg", alt: "FCRideSquad ride memory 07", width: 960, height: 1280 },
-  { src: "/photos/gallery/Memory-08.jpeg", alt: "FCRideSquad ride memory 08", width: 960, height: 1280 },
-  { src: "/photos/gallery/Memory-09.jpeg", alt: "FCRideSquad ride memory 09", width: 960, height: 1280 },
-  { src: "/photos/gallery/Memory-10.jpeg", alt: "FCRideSquad ride memory 10", width: 3072, height: 4096 },
-  { src: "/photos/gallery/Memory-11.webp", alt: "FCRideSquad ride memory 11", width: 1152, height: 1536 },
-  { src: "/photos/gallery/Memory-12.webp", alt: "FCRideSquad ride memory 12", width: 1536, height: 1152 },
+  { src: publicAsset("photos/gallery/Memory-04.jpeg"), alt: "FCRideSquad ride memory 04", width: 960, height: 1280 },
+  { src: publicAsset("photos/gallery/Memory-05.jpeg"), alt: "FCRideSquad ride memory 05", width: 960, height: 1280 },
+  { src: publicAsset("photos/gallery/Memory-06.jpeg"), alt: "FCRideSquad ride memory 06", width: 1280, height: 960 },
+  { src: publicAsset("photos/gallery/Memory-07.jpeg"), alt: "FCRideSquad ride memory 07", width: 960, height: 1280 },
+  { src: publicAsset("photos/gallery/Memory-08.jpeg"), alt: "FCRideSquad ride memory 08", width: 960, height: 1280 },
+  { src: publicAsset("photos/gallery/Memory-09.jpeg"), alt: "FCRideSquad ride memory 09", width: 960, height: 1280 },
+  { src: publicAsset("photos/gallery/Memory-10.jpeg"), alt: "FCRideSquad ride memory 10", width: 3072, height: 4096 },
+  { src: publicAsset("photos/gallery/Memory-11.webp"), alt: "FCRideSquad ride memory 11", width: 1152, height: 1536 },
+  { src: publicAsset("photos/gallery/Memory-12.webp"), alt: "FCRideSquad ride memory 12", width: 1536, height: 1152 },
 ];
 
 /**
@@ -223,7 +225,7 @@ export const SQUAD = Array.from({ length: 6 }, (_, i) => {
               : i === 6
                 ? "Had a great fun."
                 : null, // a line in their own words
-    photo: RIDER_PHOTOS[i] ?? { src: `/photos/squad/rider-${n}.jpg`, alt: `Portrait of squad rider ${n}`, width: 1200, height: 1500 },
+    photo: RIDER_PHOTOS[i] ?? { src: publicAsset(`photos/squad/rider-${n}.jpg`), alt: `Portrait of squad rider ${n}`, width: 1200, height: 1500 },
   };
 });
 

@@ -11,6 +11,11 @@ npm run build     # production build → dist/
 npm run preview
 ```
 
+## Live website
+
+Pushing to `main` builds and deploys the site with GitHub Pages:
+<https://jaydeep4s.github.io/Fc_R-de_Squad_/>.
+
 ## Adding the squad's real content
 
 **All text and facts live in [`src/data/content.js`](src/data/content.js).**
